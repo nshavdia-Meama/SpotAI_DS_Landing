@@ -1,0 +1,14 @@
+@import url('./variables.css');
+
+body {
+    margin: 0;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    background: var(--color-bg);
+    color: var(--color-text);
+}
+
+main {
+    width: 100%;
+    min-height: 100vh;
+    background: var(--color-bg);
+}

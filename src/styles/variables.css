@@ -1,0 +1,10 @@
+:root {
+    --color-bg: #ffffff;
+    --color-primary: #0a2540;
+    --color-accent: #14b8a6;
+    --color-gradient: linear-gradient(90deg, #0a2540 0%, #14b8a6 100%);
+    --color-card-bg: #f6f8fa;
+    --color-text: #1a202c;
+    --border-radius: 16px;
+    --box-shadow: 0 4px 24px rgba(10, 37, 64, 0.08);
+}
